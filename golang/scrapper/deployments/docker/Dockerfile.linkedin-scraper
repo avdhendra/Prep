@@ -1,0 +1,6 @@
+FROM golang:1.21-alpine
+WORKDIR /app
+COPY ../../cmd/linkedin-scraper .
+RUN go build -o linkedin-scraper .
+EXPOSE 8083
+CMD ["./linkedin-scraper"] 

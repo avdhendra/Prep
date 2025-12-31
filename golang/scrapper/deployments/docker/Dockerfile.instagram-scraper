@@ -1,0 +1,6 @@
+FROM golang:1.21-alpine
+WORKDIR /app
+COPY ../../cmd/instagram-scraper .
+RUN go build -o instagram-scraper .
+EXPOSE 8082
+CMD ["./instagram-scraper"] 

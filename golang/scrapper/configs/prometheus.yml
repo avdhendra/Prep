@@ -1,0 +1,16 @@
+global:
+  scrape_interval: 15s
+
+scrape_configs:
+  - job_name: 'youtube-scraper'
+    static_configs:
+      - targets: ['youtube-scraper:8081']
+  - job_name: 'instagram-scraper'
+    static_configs:
+      - targets: ['instagram-scraper:8082']
+  - job_name: 'linkedin-scraper'
+    static_configs:
+      - targets: ['linkedin-scraper:8083']
+  - job_name: 'worker'
+    static_configs:
+      - targets: ['worker:8084'] 

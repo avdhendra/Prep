@@ -1,0 +1,6 @@
+FROM golang:1.21-alpine
+WORKDIR /app
+COPY ../../cmd/worker .
+RUN go build -o worker .
+EXPOSE 8084
+CMD ["./worker"] 

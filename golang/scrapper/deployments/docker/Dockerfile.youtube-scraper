@@ -1,0 +1,6 @@
+FROM golang:1.21-alpine
+WORKDIR /app
+COPY ../../cmd/youtube-scraper .
+RUN go build -o youtube-scraper .
+EXPOSE 8081
+CMD ["./youtube-scraper"] 

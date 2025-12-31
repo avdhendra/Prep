@@ -1,0 +1,38 @@
+/*
+What is Garbage Collection?
+Garbage Collection (GC) is an automatic memory management technique that frees up 
+unused memory to prevent memory leaks. In Go, the Garbage Collector (GC) 
+automatically detects and removes unreachable objects from memory, 
+improving developer productivity by eliminating manual memory management 
+(like in C/C++).
+*/
+
+/*
+Advantages of Garbage Collection in Go
+Advantage 🚀	                           Why It’s Good? ✅
+Simplifies Memory Management	           No need to manually allocate (malloc) or free (free) memory like in C/C++.
+Prevents Memory Leaks	                   Unused memory is automatically reclaimed, reducing the risk of leaks.
+Eliminates Dangling Pointers	           GC ensures that deallocated memory is never accessed, preventing crashes.
+Reduces Developer Effort	               Developers focus on writing business logic instead of managing memory.
+Concurrency-Friendly	                   Go’s GC runs concurrently with Goroutines, ensuring smooth execution.
+*/
+
+
+/*
+Disadvantages of Garbage Collection in Go
+Disadvantage ❌	Why It’s a Problem? ⚠️
+Performance Overhead	GC consumes CPU time, which can slow down high-performance applications.
+Unpredictable Latency	GC runs asynchronously, so pauses can introduce unpredictable delays.
+More Memory Usage	GC keeps objects longer to avoid excessive cleanup, leading to higher memory consumption.
+Not Ideal for Real-Time Systems	Applications requiring strict timing (e.g., embedded systems, high-frequency trading) may suffer from GC pauses.
+*/
+
+
+/*
+ Can You Optimize Memory Management in Go?
+Yes! To reduce GC overhead:
+✅ Use Structs Instead of Pointers (if values are small, use stack allocation).
+✅ Reuse Memory (avoid frequent allocations & deallocations).
+✅ Use Sync.Pool (for object reuse in high-performance apps).
+✅ Minimize Heap Allocations (use make() efficiently).
+*/

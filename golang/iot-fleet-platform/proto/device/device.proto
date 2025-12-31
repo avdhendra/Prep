@@ -1,0 +1,11 @@
+syntax = "proto3";
+package device;
+option go_package = "github.com/example/iot-fleet-platform/proto/device;devicepb";
+
+message Device { string id = 1; string model = 2; string fleet_id = 3; string status = 4; }
+message GetDeviceRequest { string id = 1; }
+message GetDeviceResponse { Device device = 1; }
+
+service DeviceService {
+  rpc GetDevice(GetDeviceRequest) returns (GetDeviceResponse);
+}
