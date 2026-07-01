@@ -56,7 +56,7 @@ func printOddEven(n int){
 
 
 
-func main(){
+func main3(){
 	var input int
 	fmt.Print("Enter Number")
 	fmt.Scan(&input)

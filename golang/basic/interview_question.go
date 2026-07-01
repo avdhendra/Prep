@@ -54,3 +54,56 @@ func interview() {
 	printFuelEfficiency(truck)
 	printFuelEfficiency(motorcycle)
 }
+
+
+/*
+package main
+
+import "fmt"
+
+type Car struct {
+	fuel     float64
+	distance float64
+}
+
+type Truck struct {
+	fuel     float64
+	distance float64
+}
+
+type Motorcycle struct {
+	fuel     float64
+	distance float64
+}
+
+func printFuelEfficiency(v any) {
+	switch vehicle := v.(type) {
+
+	case Car:
+		eff := vehicle.distance / vehicle.fuel
+		fmt.Printf("Car efficiency: %.2f km/l\n", eff)
+
+	case Truck:
+		eff := vehicle.distance / vehicle.fuel
+		fmt.Printf("Truck efficiency: %.2f km/l\n", eff)
+
+	case Motorcycle:
+		eff := vehicle.distance / vehicle.fuel
+		fmt.Printf("Motorcycle efficiency: %.2f km/l\n", eff)
+
+	default:
+		fmt.Println("Unknown type")
+	}
+}
+
+func main() {
+	car := Car{fuel: 100, distance: 800}
+	truck := Truck{fuel: 100, distance: 600}
+	motorcycle := Motorcycle{fuel: 20, distance: 800}
+
+	printFuelEfficiency(car)
+	printFuelEfficiency(truck)
+	printFuelEfficiency(motorcycle)
+}
+
+*/
